@@ -1,5 +1,6 @@
 Agora que o seu ambiente de execução está pronto, aqui vão algumas dicas de como proceder:
 
+(Ainda não configurou seu ambiente de execução? Acesse [README](https://github.com/isaacmsl/bot-dev-ifrn/blob/master/README.md#Contribui%C3%A7%C3%B5es))
 - [Como adicionar novas funcionalidades](#novas-funcionalidades)
 - [Como resolver bugs](#resolver-bugs)
 - [Como refatorar o software](#refatorar-software)
